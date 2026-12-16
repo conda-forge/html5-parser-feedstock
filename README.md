@@ -3,11 +3,15 @@ About html5-parser-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/html5-parser-feedstock/blob/main/LICENSE.txt)
 
-Home: https://html5-parser.readthedocs.io/
+Home: https://pypi.org/project/html5-parser
 
 Package license: Apache-2.0
 
 Summary: Fast C based HTML 5 parsing for python
+
+Development: https://github.com/kovidgoyal/html5-parser
+
+Documentation: https://html5-parser.readthedocs.io/
 
 Current build status
 ====================
