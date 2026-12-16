@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.5.0"
+  version: "0.5.1"
 
 package:
   name: html5-parser
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/h/html5-parser/html5_parser-${{ version }}.tar.gz
-  sha256: 8b32ed047a99c855c8a3c57d19df1fe8384dc16fc847b42847cbe202fd91cfde
+  sha256: e673ca9c5abd4d7a3e55699ec1e1054d366fb02bdf82605513307079bbf4cb2d
   patches:
     - 0000-no-build-test.diff
 
